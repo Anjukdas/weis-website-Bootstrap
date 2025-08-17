@@ -1,0 +1,181 @@
+/* =========================
+   Global Styles
+========================= */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: #555;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* =========================
+   Header & Navigation
+========================= */
+header .logo {
+  height: 50px;
+}
+
+header ul li a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #000;
+  transition: color 0.3s ease;
+}
+
+header ul li a:hover,
+header ul li a.active-link {
+  color: #f0ad4e;
+  text-decoration: underline;
+}
+
+header button a {
+  font-weight: 500;
+}
+
+/* =========================
+   Hero Section
+========================= */
+.hero-img {
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   Services Section
+========================= */
+.card-body h5 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.card-body p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  text-decoration: none;
+  color: #f0ad4e;
+  transition: gap 0.2s ease;
+}
+
+.service-link:hover {
+  gap: 10px;
+  text-decoration: underline;
+}
+
+/* =========================
+   History Section
+========================= */
+.history-section {
+  position: relative;
+  margin-top: 4rem;
+  margin-bottom: 6rem;
+}
+
+.history-section .row.align-items-center.g-5 {
+  display: flex;
+  align-items: stretch;
+  position: relative;
+}
+
+.history-section .history-box {
+  background-color: #1f2a32;
+  color: #fff;
+  padding: 3rem;
+  position: relative;
+  z-index: 2;
+  width: 55%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.history-section .history-image {
+  position: relative;
+  margin-left: -80px; /* overlap effect */
+  z-index: 1;
+  width: 50%;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.history-section h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+/* =========================
+   Blog Section (Wissenswertes)
+========================= */
+.wissenswertes-section {
+  position: relative;
+  margin-top: -80px; /* overlap effect */
+  z-index: 2;
+  background: #fff;
+  padding: 3rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.wissenswertes-section h2 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+section p.text-uppercase {
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* =========================
+   Career Section
+========================= */
+.bg-light h3 {
+  font-size: 1.5rem;
+}
+
+/* =========================
+   Footer
+========================= */
+footer h5 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+footer p {
+  font-size: 0.9rem;
+  margin-bottom: 0;
+  color: #ccc;
+}
+
+footer img {
+  height: 45px;
+}
+
+footer hr {
+  opacity: 0.3;
+}
+
+footer p.mb-0 {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+}
